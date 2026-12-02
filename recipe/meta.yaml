@@ -1,5 +1,5 @@
 {% set name = "zenodo_backpack" %}
-{% set version = "0.4.0" %}
+{% set version = "0.5.0" %}
 
 package:
   name: "{{ name|lower }}"
@@ -7,7 +7,7 @@ package:
 
 source:
   url: "https://pypi.io/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz"
-  sha256: 5487f374dbeefc1807e6e77bd7d9236ce71393272484f9c036f9fe979ffa9040
+  sha256: 777b0c63386c0ddd4cc048ec75283e664c9d4ae83a6c6dcb1188e248e1d604dc
 
 build:
   number: 0
