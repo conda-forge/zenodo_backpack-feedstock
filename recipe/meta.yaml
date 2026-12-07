@@ -10,23 +10,24 @@ source:
   sha256: 777b0c63386c0ddd4cc048ec75283e664c9d4ae83a6c6dcb1188e248e1d604dc
 
 build:
-  number: 0
+  number: 1
   noarch: python
   script: "{{ PYTHON }} -m pip install . -vv"
 
 requirements:
   host:
     - pip
-    - python >=3.6
+    - python {{ python_min }}
     - setuptools
   run:
-    - python >=3.6
+    - python >={{ python_min }}
     - requests
     - tqdm
 
 test:
   requires:
     - pip
+    - python {{ python_min }}
   commands:
     - pip check
   imports:
