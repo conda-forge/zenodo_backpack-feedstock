@@ -10,7 +10,7 @@ source:
   sha256: 777b0c63386c0ddd4cc048ec75283e664c9d4ae83a6c6dcb1188e248e1d604dc
 
 build:
-  number: 1
+  number: 2
   noarch: python
   script: "{{ PYTHON }} -m pip install . -vv"
 
@@ -23,6 +23,7 @@ requirements:
     - python >={{ python_min }}
     - requests
     - tqdm
+    - zstandard
 
 test:
   requires:
